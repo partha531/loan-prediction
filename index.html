@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Loan-a-Saurus</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Loan-a-Saurus</h1>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#predict">Predict</a></li>
+        <li><a href="#about">About</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Home Section -->
+  <section id="home" class="home">
+    <div class="home-content">
+      <h2>Welcome to the Loan Prediction System</h2>
+      <p>Predict your loan approval chances instantly using our intelligent system.</p>
+      
+    </div>
+    <a href="#predict" class="btn">Get Started</a>
+  </section>
+
+  <!-- Prediction Form Section -->
+  <section id="predict" class="predict">
+    <h2>Loan Prediction Form</h2>
+    <form id="loanForm" class="form-container">
+      <div class="form-group">
+        <label>Gender:</label>
+        <select required>
+          <option value="">Select</option>
+          <option>Male</option>
+          <option>Female</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Married:</label>
+        <select required>
+          <option value="">Select</option>
+          <option>Yes</option>
+          <option>No</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Dependent:</label>
+        <select required>
+          <option value="">Select</option>
+          <option>0</option>
+          <option>1</option>
+          <option>2</option>
+          <option>3+</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Education:</label>
+        <select required>
+          <option value="">Select</option>
+          <option>Graduate</option>
+          <option>Not Graduate</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Applicant Income:</label>
+        <input type="number" placeholder="Enter monthly income" required />
+      </div>
+
+      <div class="form-group">
+        <label>Loan Amount (in ₹):</label>
+        <input type="number" placeholder="Enter loan amount" required />
+      </div>
+
+      <div class="form-group">
+        <label>Credit History:</label>
+        <select required>
+          <option value="">Select</option>
+          <option>1 (Good)</option>
+          <option>0 (Bad)</option>
+        </select>
+      </div>
+       <div class="form-group">
+        <label>Property Area</label>
+        <select required>
+          <option value="">Select</option>
+          <option>Urban</option>
+          <option>Semiurban</option>
+          <option>Rural</option>
+        </select>
+      </div>
+
+      <button type="submit" class="btn">Predict</button>
+    </form>
+   
+
+    <div id="result" class="result-box">
+      <!-- Prediction result will show here -->
+    </div>
+  </section>
+
+ 
+  
+
+  <footer>
+    <p>© 2025 LoanPredict | Developed by Amrita , Saroj , Sangram and Partha</p>
+  </footer>
+
+  <script>
+    // Temporary fake prediction for demo
+    document.getElementById('loanForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const resultBox = document.getElementById('result');
+      const random = Math.random() > 0.5;
+      resultBox.textContent = random ? "✅ Loan Approved!" : "❌ Loan Rejected!";
+      resultBox.style.display = "block";
+    });
+  </script>
+</body>
+</html>
